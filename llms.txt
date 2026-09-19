@@ -1,0 +1,19 @@
+# commerce-agent-failure-ledger
+
+> Track checkout and fulfillment failures without advancing receipts or customer order state.
+
+## What this repository proves
+
+User outcome: A tested order-state decision that captures the failed stage and prevents premature receipts.
+Use case: commerce-agent-errors
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.errors.capture`
+
+Infrai capabilities used: errors.capture
+Runnable entry points: see README.md
+Verification sources: `src/test/java/CommerceAgentLoopTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
