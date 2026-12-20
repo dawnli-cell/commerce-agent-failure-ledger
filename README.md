@@ -77,3 +77,7 @@ The code is intentionally plain. Before putting it into production, here is what
 
 **Commerce Agent Failure Ledger: Observability**
 - **Commerce Agent Failure Ledger:** Capture on the server (`POST /v1/errors/capture`); remove PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that use the same key.
+
+## Further reading
+
+- [2026 Agent Cost Attribution with Service Health Dashboard Metrics Query Timeout Budgets](docs/2026-agent-cost-attribution-with-service-health-d-jja4x0.md)
